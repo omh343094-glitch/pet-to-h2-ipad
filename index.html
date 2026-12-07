@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="PET → H₂">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f6f7f9">
+<title>One PET bottle, two jobs: PET to H₂ (Ibdaa 2027)</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+:root{--pet:#1971c2;--tpa:#e03131;--eg:#2f9e44;--tio:#5c636a;--h2:#0c8599;--naf:#f08c00;--ink:#1d232b;--mut:#5d6670;--bg:#f6f7f9;--line:#dde1e6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header{display:flex;align-items:center;gap:14px;padding:10px 18px 4px}
+.num{flex:none;width:58px;height:58px;border-radius:50%;background:var(--ink);color:#fff;font-size:30px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.htxt{flex:1;min-width:0}
+#sceneTitle{font-size:31px;font-weight:850;line-height:1.1;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#projTitle{font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
+.chip{flex:none;display:inline-flex;align-items:center;border-radius:999px;padding:9px 18px;font-weight:800;font-size:19px;white-space:nowrap}
+.chip.done{background:#e3f4e7;color:#1f6f31;border:3px solid #2b8a3e}
+.chip.plan{background:#eef0f2;color:#41474e;border:3px dashed #868e96}
+.chip.hyp{background:#fff4e0;color:#8a5200;border:3px dashed #e08e00}
+.chip.info{background:#e7f0fb;color:#1c4f8a;border:3px solid #4d8fd6}
+#legend{display:flex;gap:20px;justify-content:center;font-size:17px;font-weight:750;color:#343a40;padding:0 12px 2px;flex-wrap:wrap}
+#legend span{white-space:nowrap}
+#legend i{display:inline-block;width:17px;height:17px;border-radius:50%;margin-right:6px;vertical-align:-3px}
+body.nolegend #legend{display:none}
+main{flex:1;min-height:0;position:relative}
+#svg{width:100%;height:100%;display:block}
+#svg text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.scene{transition:opacity .45s ease}
+.edge{position:absolute;top:50%;transform:translateY(-50%);font-size:54px;color:#adb5bd;opacity:.45;pointer-events:none;font-weight:300}
+.edge.l{left:6px}.edge.r{right:6px}
+body.noedge .edge{display:none}
+footer{display:flex;align-items:center;gap:8px;padding:8px 12px 10px;border-top:1px solid var(--line);background:#fff}
+button{font:inherit;min-width:56px;min-height:56px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink);font-size:22px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 14px;cursor:pointer;touch-action:manipulation}
+button:active{background:#e9ecef}
+button svg{width:28px;height:28px}
+#dots{flex:1;display:flex;justify-content:center;gap:6px;min-width:0}
+.dot{width:56px;min-width:0;flex:0 1 56px;padding:0;border-radius:50%;font-size:21px}
+.dot.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+#autoBtn.on{background:#e3f4e7;border-color:#2b8a3e;color:#1f6f31}
+#micBtn.on{background:#d3f9d8;border-color:#2b8a3e;color:#1f6f31}#micBtn.on svg{animation:pulse 1.4s infinite}@keyframes pulse{50%{opacity:.35}}
+#toast{position:fixed;left:50%;top:118px;transform:translateX(-50%);background:rgba(29,35,43,.88);color:#fff;font-size:18px;font-weight:700;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:5;white-space:nowrap}#toast.show{opacity:1}
+.sep{width:1px;align-self:stretch;background:var(--line);margin:0 4px}
+#sheet{position:fixed;inset:0;background:rgba(20,24,30,.35);display:none;align-items:center;justify-content:center;z-index:10}
+#sheet.open{display:flex}
+.panel{background:#fff;border-radius:22px;padding:22px 26px;width:min(760px,94vw);max-height:90vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.panel h2{margin:0 0 6px;font-size:26px}
+.panel h3{margin:18px 0 8px;font-size:18px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #f1f3f5;font-size:20px;font-weight:650}
+.tog{min-width:96px}
+.tog.on{background:#2b8a3e;border-color:#2b8a3e;color:#fff}
+.seg{display:flex;gap:6px}
+.seg button{font-size:18px;min-width:70px}
+.seg button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{font-size:15px;color:var(--mut);margin-top:12px;line-height:1.4}
+@media (max-width:1100px){#sceneTitle{font-size:27px}.chip{font-size:17px;padding:8px 14px}#legend{font-size:15px;gap:14px}}
+@media (max-width:900px){.dot{font-size:18px}#projTitle{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="num" id="sceneNum">1</div>
+  <div class="htxt">
+    <h1 id="sceneTitle">…</h1>
+    <div id="projTitle">From PET Waste to Hydrogen: Passive Membrane-Assisted Photocatalysis over Noble-Metal-Free TiO₂ · Project 277979 · Ibdaa 2027</div>
+  </div>
+  <div id="chip" class="chip plan">…</div>
+</header>
+<div id="legend" aria-label="Colour key">
+  <span><i style="background:var(--pet)"></i>PET</span>
+  <span><i style="background:var(--tpa)"></i>TPA / terephthalate</span>
+  <span><i style="background:var(--eg)"></i>EG (ethylene glycol)</span>
+  <span><i style="background:var(--naf)"></i>Nafion N115</span>
+  <span><i style="background:#adb5bd;border:2px solid var(--tio)"></i>TiO₂</span>
+  <span><i style="background:#99e9f2;border:2px solid var(--h2)"></i>H₂</span>
+</div>
+<main id="stage">
+  <svg id="svg" viewBox="0 0 1600 860" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated explainer">
+    <defs>
+      <g id="tpa2" stroke-linejoin="round">
+        <polygon points="28,0 14,24.2 -14,24.2 -28,0 -14,-24.2 14,-24.2" fill="#fff" stroke="#e03131" stroke-width="5"/>
+        <circle r="13" fill="none" stroke="#e03131" stroke-width="3.5"/>
+        <line x1="28" y1="0" x2="44" y2="0" stroke="#e03131" stroke-width="5"/>
+        <line x1="-28" y1="0" x2="-44" y2="0" stroke="#e03131" stroke-width="5"/>
+        <text x="47" y="9" font-size="27" font-weight="800" fill="#c92a2a">COO⁻</text>
+        <text x="-47" y="9" text-anchor="end" font-size="27" font-weight="800" fill="#c92a2a">⁻OOC</text>
+      </g>
+      <g id="tpaH" stroke-linejoin="round">
+        <polygon points="28,0 14,24.2 -14,24.2 -28,0 -14,-24.2 14,-24.2" fill="#fff" stroke="#e03131" stroke-width="5"/>
+        <circle r="13" fill="none" stroke="#e03131" stroke-width="3.5"/>
+        <line x1="28" y1="0" x2="44" y2="0" stroke="#e03131" stroke-width="5"/>
+        <line x1="-28" y1="0" x2="-44" y2="0" stroke="#e03131" stroke-width="5"/>
+        <text x="47" y="9" font-size="27" font-weight="800" fill="#c92a2a">COOH</text>
+        <text x="-47" y="9" text-anchor="end" font-size="27" font-weight="800" fill="#c92a2a">HOOC</text>
+      </g>
+      <g id="hexR"><polygon points="13,0 6.5,11.3 -6.5,11.3 -13,0 -6.5,-11.3 6.5,-11.3" fill="#fff" stroke="#e03131" stroke-width="4"/></g>
+      <g id="eg">
+        <polyline points="-27,7 -9,-8 9,8 27,-7" fill="none" stroke="#2f9e44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="-30" y="18" text-anchor="end" font-size="27" font-weight="800" fill="#2b8a3e">HO</text>
+        <text x="30" y="4" font-size="27" font-weight="800" fill="#2b8a3e">OH</text>
+      </g>
+      <g id="egOx">
+        <polyline points="-27,7 -9,-8 9,8 27,-7" fill="none" stroke="#868e96" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+      </g>
+      <g id="h2m"><circle cx="-12" r="15" fill="#c5f6fa" stroke="#0c8599" stroke-width="4"/><circle cx="12" r="15" fill="#c5f6fa" stroke="#0c8599" stroke-width="4"/></g>
+      <g id="tio"><circle r="24" fill="#dee2e6" stroke="#5c636a" stroke-width="4"/><circle cx="-8" cy="-8" r="6" fill="#fff" opacity=".8"/></g>
+      <g id="tinode"><polygon points="26,0 18.4,18.4 0,26 -18.4,18.4 -26,0 -18.4,-18.4 0,-26 18.4,-18.4" fill="#ced4da" stroke="#495057" stroke-width="4"/><text y="8" text-anchor="middle" font-size="22" font-weight="900" fill="#343a40">Ti</text></g>
+      <g id="ohm"><circle r="25" fill="#fff" stroke="#495057" stroke-width="3.5"/><text y="8" text-anchor="middle" font-size="22" font-weight="800" fill="#343a40">OH⁻</text></g>
+      <g id="hpm"><circle r="21" fill="#fff3bf" stroke="#e67700" stroke-width="3.5"/><text y="8" text-anchor="middle" font-size="22" font-weight="800" fill="#8a4b00">H⁺</text></g>
+      <g id="elec"><circle r="22" fill="#3b5bdb"/><text y="8" text-anchor="middle" font-size="23" font-weight="800" fill="#fff">e⁻</text></g>
+      <g id="hole"><circle r="22" fill="#fff" stroke="#c2255c" stroke-width="4.5"/><text y="8" text-anchor="middle" font-size="23" font-weight="800" fill="#c2255c">h⁺</text></g>
+      <g id="flake"><path d="M-15,-8 L4,-15 L17,-2 L10,13 L-8,15 L-17,2 Z" fill="#a5d8ff" stroke="#1971c2" stroke-width="3" stroke-linejoin="round"/></g>
+      <g id="bottle">
+        <path d="M-22,-150 h44 v22 q0,10 10,24 q38,48 38,92 v170 q0,24 -24,24 h-92 q-24,0 -24,-24 v-170 q0,-44 38,-92 q10,-14 10,-24 z" fill="#d0ebff" stroke="#1971c2" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="-28" y="-176" width="56" height="30" rx="7" fill="#1971c2"/>
+        <rect x="-70" y="10" width="140" height="70" fill="#fff" stroke="#1971c2" stroke-width="4"/>
+        <text y="58" text-anchor="middle" font-size="34" font-weight="900" fill="#1971c2">PET</text>
+      </g>
+      <marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#495057"/></marker>
+      <marker id="arG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e44"/></marker>
+      <marker id="arU" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7048e8"/></marker>
+      <linearGradient id="phg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#5f3dc4"/><stop offset=".3" stop-color="#1c7ed6"/><stop offset=".5" stop-color="#37b24d"/><stop offset=".72" stop-color="#fab005"/><stop offset="1" stop-color="#e03131"/>
+      </linearGradient>
+      <radialGradient id="heat"><stop offset="0" stop-color="#ff922b" stop-opacity=".75"/><stop offset="1" stop-color="#ffd8a8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="uvg" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#9775fa" stop-opacity=".28"/><stop offset="1" stop-color="#9775fa" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g id="scenes"></g>
+  </svg>
+  <div class="edge l">‹</div><div class="edge r">›</div>
+</main>
+<footer>
+  <button id="prevBtn" aria-label="Previous scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div id="dots"></div>
+  <button id="nextBtn" aria-label="Next scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="sep"></div>
+  <button id="playBtn" aria-label="Pause"></button>
+  <button id="replayBtn" aria-label="Replay this scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v5h5"/></svg></button>
+  <button id="autoBtn" aria-label="Auto-play">Auto</button>
+  <button id="micBtn" aria-label="Voice control" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+  <button id="setBtn" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+  <button id="fsBtn" aria-label="Full screen" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</footer>
+
+<div id="toast"></div>
+<div id="sheet" role="dialog" aria-label="Settings">
+  <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:center"><h2>Settings</h2><button id="closeSet" aria-label="Close settings">Done</button></div>
+    <h3>Sample callouts (“Sample on the table”)</h3>
+    <div class="row"><span>Scene 1 · shredded PET</span><button class="tog" data-k="pet"></button></div>
+    <div class="row"><span>Scene 3 · TPA</span><button class="tog" data-k="tpa"></button></div>
+    <div class="row"><span>Scene 5 · Nafion membrane</span><button class="tog" data-k="naf"></button></div>
+    <h3>Display</h3>
+    <div class="row"><span>Colour key under the title</span><button class="tog" data-k="legend"></button></div>
+    <div class="row"><span>Tap left / right edge to step</span><button class="tog" data-k="edge"></button></div>
+    <h3>Auto-play</h3>
+    <div class="row"><span>Each scene plays</span><div class="seg" data-k="loops"><button data-v="1">1×</button><button data-v="2">2×</button></div></div>
+    <h3>Voice control (🎤 button)</h3>
+    <div class="row"><span>Language I present in</span><div class="seg" data-k="vlang"><button data-v="0">English</button><button data-v="1">العربية</button></div></div>
+    <div class="row"><span>Show what it heard</span><button class="tog" data-k="vshow"></button></div>
+    <div class="row"><span>Back to auto-play when idle</span><div class="seg" data-k="idle"><button data-v="0">Off</button><button data-v="2">2 min</button><button data-v="5">5 min</button></div></div>
+    <p class="note">Settings are saved on this iPad. Swipe or tap the screen edges to step, tap a number to jump. Any tap switches to manual mode; “Auto” cycles all 8 scenes. Voice: tap 🎤, then key words move the scenes (bottle · hydrolysis · acid / pH 2 · MOF / titanium · membrane / Nafion · UV light · two jobs · next steps). Needs Safari and microphone permission; swipe still works.<br>Schematic animation, not experimental data. Nothing here shows a measured H₂ amount: none has been measured yet.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+var NS='http://www.w3.org/2000/svg';
+var C={pet:'#1971c2',petL:'#d0ebff',tpa:'#e03131',tpaD:'#c92a2a',eg:'#2f9e44',egD:'#2b8a3e',tio:'#5c636a',h2:'#0c8599',naf:'#f08c00',nafD:'#b35c00',uv:'#7048e8',ink:'#1d232b',mut:'#5d6670',done:'#2b8a3e'};
+
+/* ---------- helpers ---------- */
+function clamp(x,a,b){a=a===undefined?0:a;b=b===undefined?1:b;return x<a?a:x>b?b:x;}
+function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+function seg(t,a,b){return ease(clamp((t-a)/(b-a)));}
+function lin(t,a,b){return clamp((t-a)/(b-a));}
+function lerp(a,b,u){return a+(b-a)*u;}
+function win(t,a,b,c,d){return Math.min(seg(t,a,b),1-seg(t,c,d));}
+function T(el,x,y,s,r){if(!el)return;var v='translate('+x.toFixed(1)+' '+y.toFixed(1)+')';if(s!==undefined&&s!==null&&s!==1)v+=' scale('+(+s).toFixed(3)+')';if(r)v+=' rotate('+r.toFixed(1)+')';el.setAttribute('transform',v);}
+function O(el,v){if(el)el.setAttribute('opacity',clamp(v).toFixed(3));}
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function hexPts(cx,cy,r){var p=[];for(var i=0;i<6;i++){var a=i*Math.PI/3;p.push((cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1));}return p.join(' ');}
+function tx(x,y,s,o){o=o||{};return '<text x="'+x+'" y="'+y+'"'+(o.a?' text-anchor="'+o.a+'"':'')+' font-size="'+(o.fs||30)+'" font-weight="'+(o.fw||750)+'" fill="'+(o.c||C.ink)+'"'+(o.id?' id="'+o.id+'"':'')+(o.st?' font-style="italic"':'')+'>'+s+'</text>';}
+function use(id,extra){return '<use href="#'+id+'"'+(extra||'')+'/>';}
+function wrap(id,inner){return '<g id="'+id+'">'+inner+'</g>';}
+function beaker(x,y,w,h,lvl,fill){var r=22;
+  var liq='<path d="M'+(x+5)+','+(y+lvl)+' H'+(x+w-5)+' V'+(y+h-r)+' Q'+(x+w-5)+','+(y+h-5)+' '+(x+w-r)+','+(y+h-5)+' H'+(x+r)+' Q'+(x+5)+','+(y+h-5)+' '+(x+5)+','+(y+h-r)+' Z" fill="'+fill+'"/>';
+  var gl='<path d="M'+(x-12)+','+y+' h12 v'+(h-r)+' q0,'+r+' '+r+','+r+' h'+(w-2*r)+' q'+r+',0 '+r+',-'+r+' v-'+(h-r)+' h12" fill="none" stroke="#868e96" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>';
+  return liq+gl;}
+function callout(key,x,y,item){return '<g class="callout" data-k="'+key+'" transform="translate('+x+' '+y+')">'+
+  '<rect width="410" height="106" rx="18" fill="#fff9db" stroke="#f08c00" stroke-width="3.5" stroke-dasharray="11 7"/>'+
+  '<text x="24" y="38" font-size="21" font-weight="850" fill="#8a5200" letter-spacing="1.5">SAMPLE ON THE TABLE</text>'+
+  '<text x="24" y="82" font-size="33" font-weight="900" fill="#1d232b">'+item+'</text>'+
+  '<path d="M372,28 v44 m-15,-15 l15,15 l15,-15" stroke="#8a5200" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>';}
+function gearPath(r,n){var d='',m=n*2;for(var i=0;i<m;i++){var a0=i/m*2*Math.PI,a1=(i+1)/m*2*Math.PI,R=i%2?r:r+11;d+=(i?'L':'M')+(R*Math.cos(a0)).toFixed(1)+','+(R*Math.sin(a0)).toFixed(1)+'L'+(R*Math.cos(a1)).toFixed(1)+','+(R*Math.sin(a1)).toFixed(1);}return d+'Z';}
+function pathAlong(pts){var L=[0];for(var i=1;i<pts.length;i++){var dx=pts[i][0]-pts[i-1][0],dy=pts[i][1]-pts[i-1][1];L.push(L[i-1]+Math.sqrt(dx*dx+dy*dy));}
+  var tot=L[L.length-1];return function(u){var d=clamp(u)*tot;for(var i=1;i<L.length;i++){if(d<=L[i]){var f=(d-L[i-1])/((L[i]-L[i-1])||1);return[lerp(pts[i-1][0],pts[i][0],f),lerp(pts[i-1][1],pts[i][1],f)];}}return pts[pts.length-1];};}
+function $(g,id){return g.querySelector('#'+id);}
+
+/* PET chain, drawn as a skeletal structure. Ring = terephthalate part, O–CH2–CH2–O = EG part.
+   Bonds with class "brk" are the acyl–O ester bonds that hydrolysis cuts. */
+function petChain(n,col){
+  var s='',rings=[],egs=[],brk=[],carb=[],U=238;
+  var st=' stroke="'+col+'" stroke-width="5" stroke-linecap="round" fill="none"';
+  function L(x1,y1,x2,y2){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'"'+st+'/>';}
+  function A(x,y,t){return '<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="26" font-weight="800" fill="'+col+'">'+t+'</text>';}
+  function wave(x){return '<path d="M'+x+',0 q8,-10 16,0 t16,0"'+st+'/>';}
+  for(var k=0;k<n;k++){
+    var rx=(k-(n-1)/2)*U;rings.push(rx);
+    s+='<polygon points="'+hexPts(rx,0,28)+'" fill="#fff" stroke="'+col+'" stroke-width="5" stroke-linejoin="round"/><circle cx="'+rx+'" cy="0" r="13" fill="none" stroke="'+col+'" stroke-width="3.5"/>';
+    [-1,1].forEach(function(sg){var cx=rx+sg*52;carb.push(cx);s+=L(rx+sg*28,0,cx,0)+L(cx-4,-4,cx-4,-30)+L(cx+4,-4,cx+4,-30)+A(cx,-36,'O');});
+    s+=L(rx+52,0,rx+72,0);brk.push(rx+62);
+    s+=A(rx+82,9,'O')+L(rx+92,3,rx+108,16)+L(rx+108,16,rx+136,0)+L(rx+136,0,rx+150,3)+A(rx+160,9,'O');
+    egs.push(rx+121);
+    if(k<n-1){s+=L(rx+170,0,rx+186,0);brk.push(rx+178);}else s+=wave(rx+170);
+    if(k===0){s+=wave(rx-120)+A(rx-78,9,'O')+L(rx-68,0,rx-52,0);brk.push(rx-60);}
+  }
+  return {svg:s,rings:rings,egs:egs,brk:brk,carb:carb};
+}
+
+/* ---------- scenes ---------- */
+var scenes=[];
+
+/* 1. Problem */
+scenes.push({title:'PET bottle → waste → shredded PET',chip:['done','Done · PET washed & cut'],dur:14,
+build:function(g){
+  var R=rng(11),fl='',i;this.fl=[];
+  for(i=0;i<24;i++){var ex=1180+R()*240,ey=640+R()*45-(Math.abs(ex-1300)<70?R()*30:0);this.fl.push({ex:ex,ey:ey,r:R()*360,s:.8+R()*.6,d:R()*.5,mx:(R()-.5)*120});fl+='<g class="fk">'+use('flake')+'</g>';}
+  var ch=petChain(3,C.pet);
+  g.innerHTML=
+   '<line x1="110" y1="700" x2="1500" y2="700" stroke="#ced4da" stroke-width="5" stroke-linecap="round"/>'+
+   wrap('stat',tx(70,118,'Only 9%',{fs:78,fw:900,c:C.tpa})+tx(70,166,'of 353 Mt plastic waste recycled (2019)',{fs:30})+tx(70,202,'all plastics, not PET alone [1]',{fs:22,c:C.mut,fw:600}))+
+   wrap('gears','<g transform="translate(790 590)"><path id="g1" d="'+gearPath(36,9)+'" fill="#ced4da" stroke="#495057" stroke-width="4"/></g><g transform="translate(874 590)"><path id="g2" d="'+gearPath(36,9)+'" fill="#ced4da" stroke="#495057" stroke-width="4"/></g>'+
+     '<path d="M720,520 L944,520 L912,560 L752,560 Z" fill="#f1f3f5" stroke="#495057" stroke-width="4" stroke-linejoin="round"/>')+
+   wrap('bot',use('bottle'))+
+   tx(300,762,'PET bottle',{a:'middle',fs:32,id:'l1'})+tx(470,762,'used → waste',{a:'middle',fs:32,id:'l2',c:C.mut})+
+   tx(832,762,'wash & cut',{a:'middle',fs:32,id:'l3'})+tx(1300,590,'shredded PET',{a:'middle',fs:34,fw:850,c:C.pet,id:'l4'})+
+   '<g id="fl">'+fl+'</g>'+
+   wrap('chain','<rect x="830" y="140" width="730" height="250" rx="22" fill="#fff" stroke="#a5d8ff" stroke-width="3"/>'+
+     tx(1195,186,'Inside the plastic: the PET chain',{a:'middle',fs:28,fw:850})+
+     '<g transform="translate(1195 290) scale(.78)">'+ch.svg+'</g>'+
+     tx(1195,368,'TPA + EG units joined by ester bonds',{a:'middle',fs:24,c:C.mut,fw:650}))+
+   callout('pet',1130,740,'shredded PET');
+  var fks=g.querySelectorAll('.fk');for(i=0;i<fks.length;i++)this.fl[i].el=fks[i];
+},
+tick:function(t,g){
+  var b=$(g,'bot'),x=300,y=545,r=0,s=.85,o=1;
+  O(b,seg(t,0,.8));
+  var tip=seg(t,1.6,2.5);r=90*tip;y=lerp(545,640,tip);x=lerp(300,440,tip);
+  var mv=seg(t,3.2,4.6);x=lerp(x,830,mv);y=lerp(y,520,mv);
+  var gone=seg(t,4.8,5.5);s=lerp(.85,.25,gone);y=lerp(y,575,gone);o=1-gone;
+  T(b,x,y,s,r);if(t>.8)O(b,o);
+  O($(g,'l1'),win(t,.3,.9,1.5,2));O($(g,'l2'),win(t,2.3,2.8,3.4,3.8));O($(g,'l3'),seg(t,3.6,4.2));O($(g,'l4'),seg(t,6.3,7));
+  var spin=(t>4.4&&t<6.6)?(t-4.4)*240:(t>=6.6?528:0);
+  T($(g,'g1'),0,0,1,spin);T($(g,'g2'),0,0,1,-spin+20);
+  for(var i=0;i<this.fl.length;i++){var f=this.fl[i],u=seg(t,5.1+f.d,6.4+f.d);
+    var fx=lerp(832,f.ex,u),fy=lerp(600,f.ey,u)-Math.sin(u*Math.PI)*(120+f.mx);
+    T(f.el,fx,fy,f.s*(.4+.6*u),f.r*u);O(f.el,lin(t,5.1+f.d,5.3+f.d));}
+  O($(g,'chain'),seg(t,7.4,8.4));
+  O($(g,'stat'),seg(t,0,.8));
+  g.setAttribute('opacity',(1-seg(t,13.2,14)).toFixed(3));
+}});
+
+/* 2. Hydrolysis */
+scenes.push({title:'Hydrolysis: base breaks PET into TPA²⁻ + EG',chip:['done','Done · Run 1'],dur:13,
+build:function(g){
+  var R=rng(5),i,ch=petChain(3,C.pet),cx0=1050,cy0=420;this.ch=ch;this.cx0=cx0;this.cy0=cy0;
+  var fl='';this.bf=[];for(i=0;i<9;i++){this.bf.push({x:150+R()*240,y:420+R()*190,r:R()*360,p:R()*6});fl+='<g class="bf">'+use('flake')+'</g>';}
+  var oh='';this.oh=[];for(i=0;i<ch.carb.length;i++){var a=R()*Math.PI*2;this.oh.push({sx:cx0+ch.carb[i]+(R()<.5?-1:1)*(80+R()*120),sy:cy0+(i%2?1:-1)*(200+R()*50),tx:cx0+ch.carb[i],ty:cy0+(i%2?48:-84)});oh+='<g class="oh">'+use('ohm')+'</g>';}
+  var fx='';for(i=0;i<ch.brk.length;i++)fx+='<circle class="fx" cx="'+(cx0+ch.brk[i])+'" cy="'+cy0+'" r="20" fill="#ffe066" stroke="#f59f00" stroke-width="4"/>';
+  var tp='',eg='';for(i=0;i<3;i++){tp+='<g class="tp">'+use('tpa2')+'</g>';eg+='<g class="egm">'+use('eg')+'</g>';}
+  g.innerHTML=
+   tx(280,212,'2 M KOH · 60 °C · 24 h',{a:'middle',fs:32,fw:850})+
+   beaker(110,260,340,380,120,'#e7f5ff')+'<g id="bfl">'+fl+'</g>'+
+   '<rect x="85" y="648" width="390" height="50" rx="10" fill="#495057"/><rect x="225" y="657" width="110" height="32" rx="6" fill="#212529"/>'+tx(280,682,'60 °C',{a:'middle',fs:24,fw:850,c:'#ff8787'})+
+   tx(280,760,'Run 1: 0.300 g PET',{a:'middle',fs:28,fw:750})+tx(280,796,'in 30 mL 2 M KOH',{a:'middle',fs:26,fw:650,c:C.mut})+
+   '<circle cx="300" cy="520" r="62" fill="none" stroke="#495057" stroke-width="4" stroke-dasharray="8 6"/>'+
+   '<line x1="356" y1="494" x2="600" y2="150" stroke="#adb5bd" stroke-width="3" stroke-dasharray="8 6"/><line x1="350" y1="556" x2="600" y2="720" stroke="#adb5bd" stroke-width="3" stroke-dasharray="8 6"/>'+
+   '<rect x="600" y="130" width="960" height="600" rx="26" fill="#fff" stroke="#ced4da" stroke-width="3"/>'+
+   tx(cx0,262,'PET chain (ester bonds)',{a:'middle',fs:30,fw:850,c:C.pet,id:'lc'})+
+   tx(cx0,610,'OH⁻ cuts every ester bond',{a:'middle',fs:28,fw:750,id:'lo'})+
+   '<g id="chain" transform="translate('+cx0+' '+cy0+')">'+ch.svg+'</g>'+fx+oh+tp+eg+
+   tx(cx0,180,'TPA²⁻ (dissolved, as K₂TPA)',{a:'middle',fs:30,fw:850,c:C.tpaD,id:'lt'})+
+   tx(cx0,700,'EG, ethylene glycol (dissolved)',{a:'middle',fs:30,fw:850,c:C.egD,id:'le'})+
+   tx(cx0,800,'PET + 2 KOH → K₂TPA + EG',{a:'middle',fs:36,fw:850,id:'eq'})+tx(cx0,836,'(per repeat unit)',{a:'middle',fs:22,fw:600,c:C.mut,id:'eq2'});
+  this.bfE=g.querySelectorAll('.bf');this.ohE=g.querySelectorAll('.oh');this.fxE=g.querySelectorAll('.fx');this.tpE=g.querySelectorAll('.tp');this.egE=g.querySelectorAll('.egm');
+},
+tick:function(t,g){
+  var i,ch=this.ch,cx0=this.cx0,cy0=this.cy0;
+  for(i=0;i<this.bf.length;i++){var b=this.bf[i];T(this.bfE[i],b.x+Math.sin(t*1.3+b.p)*6,b.y+Math.cos(t+b.p)*5,lerp(1.1,.12,seg(t,.8,9)),b.r+t*15);O(this.bfE[i],1-seg(t,8,9.5));}
+  O($(g,'chain'),seg(t,0,.8)*(1-seg(t,5.2,6.6)));O($(g,'lc'),win(t,.2,.9,4.6,5.2));O($(g,'lo'),win(t,1.6,2.2,4.8,5.3));
+  for(i=0;i<this.oh.length;i++){var o=this.oh[i],u=seg(t,1.4+i*.18,3.9+i*.12);T(this.ohE[i],lerp(o.sx,o.tx,u),lerp(o.sy,o.ty,u));O(this.ohE[i],win(t,1.3+i*.18,1.8+i*.18,4.6,5.2));}
+  for(i=0;i<this.fxE.length;i++){var f=win(t,4.5,4.8,5.0,5.5);this.fxE[i].setAttribute('r',(10+30*lin(t,4.5,5.5)).toFixed(1));O(this.fxE[i],f);}
+  var sp=seg(t,5.3,7.4);
+  for(i=0;i<3;i++){T(this.tpE[i],lerp(cx0+ch.rings[i],cx0+[-300,0,300][i],sp),lerp(cy0,[245,300,245][i],sp),lerp(1,.88,sp));O(this.tpE[i],seg(t,5.2,6.2));
+    T(this.egE[i],cx0+ch.egs[i]-(i===2?20:0),lerp(cy0,620,sp));O(this.egE[i],seg(t,5.2,6.2));}
+  O($(g,'lt'),seg(t,7,7.8));O($(g,'le'),seg(t,7,7.8));O($(g,'eq'),seg(t,7.6,8.4));O($(g,'eq2'),seg(t,7.6,8.4));
+  g.setAttribute('opacity',(1-seg(t,12.3,13)).toFixed(3));
+}});
+
+/* 3. Acidify to pH 2 */
+scenes.push({title:'Acidify to pH 2: TPA comes out as a white solid',chip:['done','Done · single preliminary trial'],dur:17,
+build:function(g){
+  var R=rng(21),i,pp='';this.pp=[];
+  for(i=0;i<38;i++){this.pp.push({x:115+R()*250,y:420+R()*200,bx:118+R()*244,by:632+R()*16,r:4+R()*4,d:R()*1.4});pp+='<circle class="pp" r="6" fill="#fff" stroke="#868e96" stroke-width="2"/>';}
+  var dr='';for(i=0;i<7;i++)dr+='<ellipse class="dr" rx="8" ry="11" fill="#ffc9c9" stroke="#e03131" stroke-width="2.5"/>';
+  var gd='';for(i=0;i<4;i++)gd+='<ellipse class="gd" rx="6" ry="9" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2.5"/>';
+  var phY=function(p){return 660-p/14*360;};this.phY=phY;
+  var stack='';[[735,640],[865,640],[670,684],[800,684],[930,684]].forEach(function(p){stack+='<g transform="translate('+p[0]+' '+p[1]+') scale(.45)">'+use('tpaH')+'</g>';});
+  g.innerHTML=
+   beaker(90,300,300,360,100,'#e7f5ff')+'<rect id="cloud" x="96" y="402" width="288" height="250" fill="#fff" opacity="0"/>'+pp+
+   '<g transform="translate(240 150)"><ellipse cx="0" cy="-42" rx="26" ry="30" fill="#ffc9c9" stroke="#c92a2a" stroke-width="4"/><rect x="-13" y="-14" width="26" height="92" rx="5" fill="#f8f9fa" stroke="#868e96" stroke-width="4"/><path d="M-6,78 L0,96 L6,78" fill="#f8f9fa" stroke="#868e96" stroke-width="4" stroke-linejoin="round"/></g>'+
+   tx(196,140,'HCl',{a:'end',fs:36,fw:900,c:C.tpaD})+dr+
+   '<rect x="432" y="300" width="30" height="360" rx="8" fill="url(#phg)"/>'+tx(447,288,'pH',{a:'middle',fs:22,fw:800,c:C.mut})+
+   tx(474,322,'basic',{fs:21,fw:650,c:C.mut})+tx(474,656,'acidic',{fs:21,fw:650,c:C.mut})+
+   '<g id="mk"><path d="M0,0 L18,-12 L18,12 Z" fill="#1d232b"/></g>'+tx(496,0,'pH 2',{fs:31,fw:900,id:'ph2'})+
+   '<rect x="590" y="150" width="420" height="560" rx="24" fill="#fff" stroke="#ced4da" stroke-width="3"/>'+tx(800,192,'molecule view',{a:'middle',fs:22,fw:700,c:C.mut})+
+   tx(800,250,'basic: TPA²⁻ (dissolved)',{a:'middle',fs:27,fw:850,c:C.tpaD,id:'lb'})+
+   '<g id="m2">'+use('tpa2')+'</g><g id="mH">'+use('tpaH')+'</g><g id="h1">'+use('hpm')+'</g><g id="h2">'+use('hpm')+'</g>'+
+   tx(800,452,'pH 2: HOOC–C₆H₄–COOH',{a:'middle',fs:27,fw:850,c:C.tpaD,id:'la'})+tx(800,486,'insoluble → white solid',{a:'middle',fs:24,fw:700,id:'la2'})+
+   '<g id="stack"><rect x="606" y="606" width="388" height="104" rx="16" fill="#f8f9fa" stroke="#ced4da" stroke-width="3"/>'+stack+'</g>'+
+   tx(800,800,'K₂TPA + 2 HCl → TPA↓ + 2 KCl',{a:'middle',fs:32,fw:850,id:'eq'})+
+   '<circle id="hl1" cx="1120" cy="240" r="78" fill="#fff3bf"/><circle id="hl2" cx="1300" cy="240" r="78" fill="#fff3bf"/><circle id="hl3" cx="1470" cy="240" r="78" fill="#fff3bf"/>'+
+   '<g transform="translate(1120 236)"><path d="M-58,-52 L58,-52 L10,8 L10,48 L-10,48 L-10,8 Z" fill="#f8f9fa" stroke="#495057" stroke-width="4" stroke-linejoin="round"/><path id="cake" d="M-40,-50 Q0,-80 40,-50 Z" fill="#fff" stroke="#868e96" stroke-width="3"/></g>'+gd+
+   '<g transform="translate(1300 240)"><rect x="-62" y="-52" width="124" height="104" rx="12" fill="#f1f3f5" stroke="#495057" stroke-width="4"/><rect id="win" x="-42" y="-34" width="84" height="48" rx="6" fill="#ffe8cc" stroke="#495057" stroke-width="3"/>'+tx(0,40,'60 °C',{a:'middle',fs:20,fw:850,c:'#d9480f'})+'</g>'+
+   '<g transform="translate(1470 250)"><rect x="-6" y="-40" width="12" height="40" fill="#868e96"/><path d="M-52,-44 h104" stroke="#495057" stroke-width="7" stroke-linecap="round"/><path id="pow" d="M-24,-48 Q0,-66 24,-48 Z" fill="#fff" stroke="#868e96" stroke-width="3"/><rect x="-70" y="0" width="140" height="46" rx="8" fill="#495057"/><rect x="-52" y="9" width="104" height="28" rx="4" fill="#d3f9d8"/>'+tx(0,32,'0.000 g',{a:'middle',fs:21,fw:850,c:'#1d232b',id:'bal'})+'</g>'+
+   tx(1120,350,'filter',{a:'middle',fs:28})+tx(1300,350,'dry',{a:'middle',fs:28})+tx(1470,350,'weigh',{a:'middle',fs:28})+
+   tx(1040,394,'liquid: EG (+ residual terephthalate, KCl)',{fs:22,fw:750,c:C.egD,id:'liq'})+
+   '<g id="res"><rect x="1035" y="420" width="520" height="290" rx="22" fill="#fff" stroke="#2b8a3e" stroke-width="4"/>'+
+     tx(1295,498,'0.160 g TPA',{a:'middle',fs:62,fw:900,c:C.tpaD})+tx(1295,548,'61.7% of theoretical (0.259 g)',{a:'middle',fs:31,fw:850})+
+     tx(1295,584,'from 0.300 g PET · single preliminary trial',{a:'middle',fs:21,fw:650,c:C.mut})+
+     '<line x1="1065" y1="606" x2="1525" y2="606" stroke="#e9ecef" stroke-width="3"/>'+
+     tx(1295,644,'¹H NMR: one singlet, δ 8.00',{a:'middle',fs:24,fw:750})+tx(1295,684,'FTIR: acid C=O 1681 cm⁻¹',{a:'middle',fs:24,fw:750})+'</g>'+
+   callout('tpa',60,724,'TPA (white solid)');
+  this.ppE=g.querySelectorAll('.pp');this.drE=g.querySelectorAll('.dr');this.gdE=g.querySelectorAll('.gd');
+},
+tick:function(t,g){
+  var i;
+  for(i=0;i<this.drE.length;i++){var a=.4+i*.5,u=lin(t,a,a+.45);T(this.drE[i],240,lerp(250,400,u*u));O(this.drE[i],(t>a&&t<a+.45)?1:0);}
+  var ph=lerp(13.6,2,seg(t,.5,4.2));var y=this.phY(ph);T($(g,'mk'),466,y);var p2=$(g,'ph2');p2.setAttribute('y',(y+12).toFixed(1));O(p2,seg(t,3.9,4.4));
+  O($(g,'cloud'),.55*seg(t,3,4.5)*(1-.8*seg(t,5.5,7.5)));
+  for(i=0;i<this.pp.length;i++){var q=this.pp[i],ap=3.1+q.d*.8,sd=seg(t,4.6+q.d,7+q.d*.6);T(this.ppE[i],lerp(q.x,q.bx,sd),lerp(q.y,q.by,sd));this.ppE[i].setAttribute('r',q.r);O(this.ppE[i],lin(t,ap,ap+.6));}
+  var cx=800,cy=330;
+  T($(g,'m2'),cx,cy);O($(g,'m2'),1-seg(t,3.6,4.2));O($(g,'lb'),1-seg(t,3.6,4.2));
+  var hu=seg(t,1.8,3.5);T($(g,'h1'),lerp(620,cx-150,hu),lerp(200,cy+2,hu));T($(g,'h2'),lerp(980,cx+150,hu),lerp(200,cy+2,hu));
+  O($(g,'h1'),win(t,1.6,2,3.6,4));O($(g,'h2'),win(t,1.6,2,3.6,4));
+  var dn=seg(t,4.8,6.4);T($(g,'mH'),cx,lerp(cy,584,dn),lerp(1,.5,dn));O($(g,'mH'),seg(t,3.6,4.2)*(1-seg(t,6.2,6.6)));
+  O($(g,'la'),seg(t,4,4.6));O($(g,'la2'),seg(t,4.4,5));O($(g,'stack'),seg(t,6,6.6));O($(g,'eq'),seg(t,5,5.8));
+  O($(g,'hl1'),win(t,7,7.4,8.8,9.2));O($(g,'hl2'),win(t,9,9.4,10.8,11.2));O($(g,'hl3'),seg(t,11,11.4));
+  O($(g,'cake'),seg(t,7.2,7.8));O($(g,'liq'),seg(t,7.6,8.3));
+  for(i=0;i<this.gdE.length;i++){var a2=7.5+i*.35,u2=lin(t,a2,a2+.5);T(this.gdE[i],1120,lerp(292,330,u2));O(this.gdE[i],(t>a2&&t<a2+.5&&t<9.2)?1:0);}
+  $(g,'win').setAttribute('fill',(t>9.2&&t<11.2)?'#ffa94d':'#ffe8cc');
+  O($(g,'pow'),seg(t,11.1,11.5));
+  var w=seg(t,11.4,12.6)*0.160;$(g,'bal').textContent=w.toFixed(3)+' g';
+  O($(g,'res'),seg(t,12.4,13.3));
+  g.setAttribute('opacity',(1-seg(t,16.3,17)).toFixed(3));
+}});
+
+/* 4. TPA -> MIL-125(Ti) -> TiO2 */
+scenes.push({title:'TPA → MIL-125(Ti) → TiO₂ photocatalyst',chip:['plan','Planned · 18–27 Dec'],dur:15,
+build:function(g){
+  var R=rng(4),i,j,nodes=[],struts=[],cx=760,cy=420,sp=150;
+  for(i=0;i<3;i++)for(j=0;j<3;j++)nodes.push([cx+(j-1)*sp,cy+(i-1)*sp]);
+  for(i=0;i<3;i++)for(j=0;j<2;j++){struts.push({x:cx+(j-.5)*sp,y:cy+(i-1)*sp,v:0});struts.push({x:cx+(i-1)*sp,y:cy+(j-.5)*sp,v:1});}
+  this.nodes=nodes.map(function(p,k){return{x:p[0],y:p[1],sx:180+(k%3)*50,sy:540+Math.floor(k/3)*50,cx:1335+Math.cos(k*2.4)*(k?60+R()*45:0),cy:410+Math.sin(k*2.4)*(k?60+R()*45:0)};});
+  this.struts=struts.map(function(s,k){s.sx=150+(k%4)*52;s.sy=290+Math.floor(k/4)*52;s.d=k*.17;return s;});
+  var ns='',ss='',ps='',tp='',ti='';
+  this.struts.forEach(function(s){ss+='<g class="st"><line x1="-50" y1="0" x2="50" y2="0" stroke="#e03131" stroke-width="7" stroke-linecap="round"/>'+use('hexR')+'</g>';});
+  this.nodes.forEach(function(){ns+='<g class="nd">'+use('tinode')+'</g>';ps+='<g class="pt">'+use('tio')+'</g>';});
+  var w='';for(i=0;i<6;i++)w+=tx(0,0,i%2?'H₂O':'CO₂',{a:'middle',fs:24,fw:750,c:C.mut}).replace('<text','<text class="wi"');
+  g.innerHTML=
+   tx(230,250,'recovered TPA',{a:'middle',fs:28,fw:850,c:C.tpaD,id:'la'})+tx(230,690,'Ti(OiPr)₄',{a:'middle',fs:28,fw:850,c:'#495057',id:'lt'})+
+   '<line x1="360" y1="420" x2="560" y2="420" stroke="#495057" stroke-width="6" marker-end="url(#arK)"/>'+tx(460,392,'DMF / methanol',{a:'middle',fs:22,fw:700})+tx(460,458,'150 °C · 24 h',{a:'middle',fs:22,fw:700})+
+   '<ellipse id="heat" cx="760" cy="420" rx="260" ry="240" fill="url(#heat)" opacity="0"/>'+ss+ns+
+   tx(760,650,'MIL-125(Ti)',{a:'middle',fs:34,fw:900})+tx(760,686,'porous framework (MOF)',{a:'middle',fs:24,fw:650,c:C.mut})+
+   '<line x1="960" y1="420" x2="1160" y2="420" stroke="#d9480f" stroke-width="6" marker-end="url(#arK)"/>'+tx(1060,392,'calcine in air',{a:'middle',fs:22,fw:800,c:'#d9480f'})+tx(1060,458,'450 °C · 2 h',{a:'middle',fs:22,fw:800,c:'#d9480f'})+
+   w+ps+
+   tx(1335,650,'TiO₂ photocatalyst',{a:'middle',fs:34,fw:900,id:'lc'})+tx(1335,686,'no noble metal (no Pt)',{a:'middle',fs:24,fw:800,c:C.done,id:'lc2'})+
+   tx(800,800,'Compared with: P25 (commercial TiO₂) · TiO₂ from reagent TPA',{a:'middle',fs:24,fw:650,c:C.mut});
+  this.stE=g.querySelectorAll('.st');this.ndE=g.querySelectorAll('.nd');this.ptE=g.querySelectorAll('.pt');this.wiE=g.querySelectorAll('.wi');
+},
+tick:function(t,g){
+  var i;
+  for(i=0;i<this.struts.length;i++){var s=this.struts[i],u=seg(t,.8+s.d,2.4+s.d);T(this.stE[i],lerp(s.sx,s.x,u),lerp(s.sy,s.y,u),lerp(.45,1,u),(s.v?90:0)*u+(1-u)*20);
+    O(this.stE[i],lerp(1,.13,seg(t,6.6,8.6)));}
+  for(i=0;i<this.nodes.length;i++){var n=this.nodes[i],v=seg(t,.4+i*.12,2+i*.12);T(this.ndE[i],lerp(n.sx,n.x,v),lerp(n.sy,n.y,v),lerp(.6,1,v));
+    O(this.ndE[i],lerp(1,.18,seg(t,7.2,8.4)));
+    var m=seg(t,7.4,9.2);T(this.ptE[i],lerp(n.x,n.cx,m),lerp(n.y,n.cy,m),lerp(.8,1.15,m));O(this.ptE[i],seg(t,7.2,7.8));}
+  O($(g,'heat'),win(t,6,6.8,8.6,9.6));
+  for(i=0;i<this.wiE.length;i++){var a=6.6+i*.3,u2=lin(t,a,a+1.6);this.wiE[i].setAttribute('x',(640+i*48).toFixed(0));this.wiE[i].setAttribute('y',(lerp(330,190,u2)).toFixed(0));O(this.wiE[i],Math.sin(u2*Math.PI));}
+  O($(g,'la'),1-seg(t,3,4));O($(g,'lt'),1-seg(t,3,4));O($(g,'lc'),seg(t,9,9.8));O($(g,'lc2'),seg(t,9.4,10.2));
+  g.setAttribute('opacity',(1-seg(t,14.3,15)).toFixed(3));
+}});
+
+/* 5. Passive membrane */
+scenes.push({title:'Passive membrane: EG crosses by itself',chip:['hyp','Hypothesis · not yet tested'],dur:14,
+build:function(g){
+  var R=rng(9),i,eg='',tp='',marks='';this.eg=[];this.tp=[];
+  var EP=[[480,300],[660,340],[300,450],[250,555],[650,605],[260,330],[430,615]],ED=[[900,320],[1090,330],[950,440],[1130,440],[1010,560]],TP=[[600,248],[420,395],[430,505]];
+  for(i=0;i<EP.length;i++){this.eg.push({x:EP[i][0],y:EP[i][1],dx:i<5?ED[i][0]:0,dy:i<5?ED[i][1]:0,p:R()*6,cross:i<5,tc:1+i*1.9});eg+='<g class="e">'+use('eg')+'</g>';}
+  for(i=0;i<TP.length;i++){this.tp.push({x:TP[i][0],y:TP[i][1],p:R()*6,ta:2.2+i*2.8});tp+='<g class="tp">'+use('tpa2')+'</g>';}
+  for(i=0;i<9;i++){var yy=225+i*48;marks+='<g transform="translate('+(i%2?818:782)+' '+yy+')"><circle r="11" fill="#fff" stroke="#d9480f" stroke-width="3"/><path d="M-5,0 h10" stroke="#d9480f" stroke-width="3.5"/></g>';}
+  var fx='';for(i=0;i<TP.length;i++)fx+='<g class="fx" opacity="0"><path d="M-14,-14 L14,14 M14,-14 L-14,14" stroke="#e03131" stroke-width="6" stroke-linecap="round"/></g>';
+  var ti='';[[1230,575],[1270,550],[1310,580],[1350,552],[1390,578],[1250,600],[1330,605]].forEach(function(p){ti+='<g transform="translate('+p[0]+' '+p[1]+') scale(.8)">'+use('tio')+'</g>';});
+  g.innerHTML=
+   tx(800,82,'No pump · No power',{a:'middle',fs:40,fw:900})+
+   tx(800,164,'Nafion N115 · 127 µm',{a:'middle',fs:28,fw:850,c:C.nafD})+
+   '<rect x="150" y="190" width="1300" height="450" rx="30" fill="#f1f8ff" stroke="#868e96" stroke-width="5"/>'+
+   '<rect x="780" y="190" width="40" height="450" fill="#ffd8a8" stroke="#f08c00" stroke-width="4"/>'+marks+
+   tx(185,240,'Feed side (pH 7)',{fs:30,fw:900})+tx(1415,240,'Catalyst side',{a:'end',fs:30,fw:900})+
+   '<rect x="1195" y="520" width="225" height="105" rx="14" fill="none" stroke="#868e96" stroke-width="3" stroke-dasharray="8 6"/>'+ti+tx(1307,508,'TiO₂',{a:'middle',fs:26,fw:850,c:'#495057'})+
+   eg+tp+fx+
+   '<line x1="560" y1="690" x2="1040" y2="690" stroke="#2f9e44" stroke-width="9" stroke-linecap="round" marker-end="url(#arG)"/>'+tx(800,676,'EG moves this way',{a:'middle',fs:24,fw:850,c:C.egD})+
+   '<circle cx="172" cy="762" r="11" fill="#2f9e44"/>'+tx(192,772,'EG (neutral): crosses',{fs:27,fw:800})+
+   '<circle cx="512" cy="762" r="11" fill="#e03131"/>'+tx(532,772,'TPA²⁻: pushed back by –SO₃⁻',{fs:27,fw:800})+
+   tx(160,818,'Planned dark test · Gate 2: ≥25% of feed EG on the other side after 240 min',{fs:21,fw:650,c:C.mut})+
+   callout('naf',1130,732,'Nafion membrane');
+  this.eE=g.querySelectorAll('.e');this.tE=g.querySelectorAll('.tp');this.fE=g.querySelectorAll('.fx');
+},
+tick:function(t,g){
+  var i;
+  for(i=0;i<this.eg.length;i++){var e=this.eg[i],wx=Math.sin(t*1.1+e.p)*8,wy=Math.cos(t*.9+e.p)*7,x=e.x+wx,y=e.y+wy,s=.82;
+    if(e.cross){var a=seg(t,e.tc,e.tc+1.1),b=lin(t,e.tc+1.1,e.tc+2.3),c=seg(t,e.tc+2.3,e.tc+3.4);
+      if(t>e.tc){x=lerp(e.x+wx,738,a);y=lerp(e.y+wy,e.y,a);}
+      if(t>e.tc+1.1){x=lerp(738,862,b);y=e.y;}
+      if(t>e.tc+2.3){x=lerp(862,e.dx+wx,c);y=lerp(e.y,e.dy+wy,c);}}
+    T(this.eE[i],x,y,s);}
+  for(i=0;i<this.tp.length;i++){var p=this.tp[i],bx=p.x+Math.sin(t*.8+p.p)*7,by=p.y+Math.cos(t*.7+p.p)*6,go=seg(t,p.ta,p.ta+1.1),back=seg(t,p.ta+1.25,p.ta+2.4);
+    var px=lerp(bx,668,go);px=lerp(px,bx,back);T(this.tE[i],px,by,.62);
+    T(this.fE[i],762,by);O(this.fE[i],win(t,p.ta+1,p.ta+1.15,p.ta+1.6,p.ta+2));}
+  g.setAttribute('opacity',(seg(t,0,.5)*(1-seg(t,13.4,14))).toFixed(3));
+}});
+
+/* 6. Light on TiO2 */
+scenes.push({title:'UV light on TiO₂: EG → H₂',chip:['hyp','Planned · not yet tested'],dur:12,
+build:function(g){
+  g.innerHTML=
+   '<rect x="80" y="300" width="26" height="400" fill="#ffd8a8" stroke="#f08c00" stroke-width="3"/>'+tx(93,285,'N115',{a:'middle',fs:20,fw:800,c:C.nafD})+
+   '<path d="M330,140 L950,140 L1000,300 L280,300 Z" fill="url(#uvg)"/>'+
+   '<rect x="330" y="108" width="620" height="34" rx="17" fill="#7048e8"/>'+tx(640,92,'UV 365–375 nm',{a:'middle',fs:30,fw:900,c:C.uv})+
+   '<g id="ph1"><path d="M0,0 q10,10 0,20 t0,20 t0,20 t0,20" fill="none" stroke="#7048e8" stroke-width="5" marker-end="url(#arU)"/></g>'+
+   '<g id="ph2"><path d="M0,0 q10,10 0,20 t0,20 t0,20 t0,20" fill="none" stroke="#7048e8" stroke-width="5" marker-end="url(#arU)"/></g>'+
+   '<circle cx="640" cy="480" r="200" fill="#f1f3f5" stroke="#5c636a" stroke-width="6"/><circle cx="570" cy="400" r="40" fill="#fff" opacity=".7"/>'+
+   tx(640,730,'TiO₂ (no Pt)',{a:'middle',fs:32,fw:900,c:'#495057'})+
+   '<circle id="fl1" cx="620" cy="450" r="10" fill="#fff3bf" stroke="#fab005" stroke-width="4"/><circle id="fl2" cx="680" cy="510" r="10" fill="#fff3bf" stroke="#fab005" stroke-width="4"/>'+
+   '<g id="e1">'+use('elec')+'</g><g id="e2">'+use('elec')+'</g><g id="k1">'+use('hole')+'</g><g id="k2">'+use('hole')+'</g>'+
+   '<g id="hp1">'+use('hpm')+'</g><g id="hp2">'+use('hpm')+'</g>'+
+   '<g id="bub"><circle r="46" fill="#e3fafc" stroke="#0c8599" stroke-width="4" opacity=".9"/>'+use('h2m')+'</g>'+
+   tx(980,210,'H₂',{fs:46,fw:900,c:C.h2,id:'lh'})+tx(980,244,'planned · not yet measured',{fs:21,fw:750,c:'#8a5200',id:'lh2'})+
+   tx(862,470,'2 H⁺ + 2 e⁻ → H₂',{fs:27,fw:850,id:'lr'})+
+   '<g id="egi">'+use('eg')+'</g><g id="egx">'+use('egOx')+'</g>'+
+   tx(130,790,'h⁺ / •OH oxidise EG',{fs:28,fw:850,c:C.egD,id:'lo'})+tx(130,826,'→ glycolaldehyde → … → CO₂',{fs:22,fw:650,c:C.mut,id:'lo2'})+
+   '<rect x="1110" y="270" width="440" height="400" rx="22" fill="#fff" stroke="#ced4da" stroke-width="3"/>'+tx(1330,308,'band gap',{a:'middle',fs:24,fw:850,c:C.mut})+
+   '<rect x="1240" y="330" width="280" height="40" rx="8" fill="#dbe4ff" stroke="#3b5bdb" stroke-width="3"/>'+tx(1380,395,'conduction band',{a:'middle',fs:20,fw:700,c:C.mut})+
+   '<rect x="1240" y="580" width="280" height="40" rx="8" fill="#ffdeeb" stroke="#c2255c" stroke-width="3"/>'+tx(1380,648,'valence band',{a:'middle',fs:20,fw:700,c:C.mut})+
+   '<line x1="1180" y1="475" x2="1180" y2="380" stroke="#495057" stroke-width="4" marker-end="url(#arK)"/><line x1="1180" y1="475" x2="1180" y2="570" stroke="#495057" stroke-width="4" marker-end="url(#arK)"/>'+
+   tx(1196,470,'3.2 eV',{fs:28,fw:900})+tx(1196,500,'(anatase)',{fs:18,fw:650,c:C.mut})+
+   '<g id="be1">'+use('elec')+'</g><g id="be2">'+use('elec')+'</g><g id="bh1">'+use('hole')+'</g><g id="bh2">'+use('hole')+'</g>'+
+   tx(1550,830,'Bare TiO₂ may give little H₂: Gate 1 checks it',{a:'end',fs:21,fw:650,c:C.mut});
+},
+tick:function(t,g){
+  var p1=lin(t,.3,1.3),p2=lin(t,.9,1.9);
+  T($(g,'ph1'),620,lerp(150,300,p1));O($(g,'ph1'),(t>.3&&t<1.3)?1:0);T($(g,'ph2'),680,lerp(150,355,p2));O($(g,'ph2'),(t>.9&&t<1.9)?1:0);
+  O($(g,'fl1'),win(t,1.25,1.35,1.5,1.8));O($(g,'fl2'),win(t,1.85,1.95,2.1,2.4));
+  var a=seg(t,1.5,3),b=seg(t,2.1,3.6);
+  T($(g,'e1'),lerp(620,805,a),lerp(450,345,a),.85);T($(g,'e2'),lerp(680,830,b),lerp(510,390,b),.85);
+  T($(g,'k1'),lerp(620,470,a),lerp(450,600,a),.85);T($(g,'k2'),lerp(680,500,b),lerp(510,640,b),.85);
+  O($(g,'e1'),win(t,1.4,1.6,3.9,4.1));O($(g,'e2'),win(t,2,2.2,3.9,4.1));O($(g,'k1'),win(t,1.4,1.6,3.9,4.1));O($(g,'k2'),win(t,2,2.2,3.9,4.1));
+  var hh=seg(t,2.6,3.8);T($(g,'hp1'),lerp(980,860,hh),lerp(300,330,hh),.85);T($(g,'hp2'),lerp(1010,872,hh),lerp(420,385,hh),.85);
+  O($(g,'hp1'),win(t,2.4,2.7,3.9,4.1));O($(g,'hp2'),win(t,2.4,2.7,3.9,4.1));
+  var r=seg(t,4.1,7.6);T($(g,'bub'),lerp(860,900,r),lerp(360,150,r),lerp(.4,1,seg(t,3.9,4.4)));O($(g,'bub'),seg(t,3.9,4.3)*(1-seg(t,7.3,7.9)));
+  O($(g,'lh'),seg(t,4.3,5));O($(g,'lh2'),seg(t,4.6,5.3));O($(g,'lr'),seg(t,3.9,4.6));
+  var m=seg(t,.4,3.2);T($(g,'egi'),lerp(150,395,m),lerp(610,640,m),.9);O($(g,'egi'),seg(t,.3,.8)*(1-seg(t,3.9,4.4)));
+  var d=seg(t,4.2,7);T($(g,'egx'),lerp(395,300,d),lerp(640,700,d),.9);O($(g,'egx'),seg(t,3.9,4.4)*(1-seg(t,6.4,7.2)));
+  O($(g,'lo'),seg(t,3.9,4.6));O($(g,'lo2'),seg(t,4.3,5));
+  T($(g,'be1'),1330,lerp(600,350,seg(t,1.35,1.8)),.7);T($(g,'be2'),1430,lerp(600,350,seg(t,1.95,2.4)),.7);
+  T($(g,'bh1'),1330,600,.7);T($(g,'bh2'),1430,600,.7);
+  O($(g,'be1'),win(t,1.25,1.35,9,9.6));O($(g,'be2'),win(t,1.85,1.95,9,9.6));O($(g,'bh1'),win(t,1.35,1.6,9,9.6));O($(g,'bh2'),win(t,1.95,2.2,9,9.6));
+  g.setAttribute('opacity',(1-seg(t,11.4,12)).toFixed(3));
+}});
+
+/* 7. Full loop */
+scenes.push({title:'One bottle, two jobs',chip:['info','TPA & EG recovered ✓ · rest planned'],dur:12,
+build:function(g){
+  var up=[[300,450],[380,450],[380,230],[445,230]],up2=[[675,230],[785,230]],up3=[[1015,230],[1095,230]],dn=[[380,450],[380,650],[445,650]],dn2=[[675,650],[785,650]],dn3=[[1015,650],[1095,650]],vt=[[1210,285],[1210,595]];
+  this.paths=[{f:pathAlong(up),c:C.tpa,solid:1,n:6},{f:pathAlong(dn),c:C.eg,solid:1,n:6},{f:pathAlong(up2),c:C.tpa,n:2},{f:pathAlong(up3),c:C.tio,n:2},{f:pathAlong(dn2),c:C.eg,n:2},{f:pathAlong(dn3),c:C.eg,n:2},{f:pathAlong(vt),c:C.tio,n:3}];
+  function pl(p,col,dash){return '<polyline points="'+p.map(function(q){return q.join(',');}).join(' ')+'" fill="none" stroke="'+col+'" stroke-width="6" stroke-linejoin="round"'+(dash?' stroke-dasharray="12 10"':'')+' opacity=".55"/>';}
+  function node(id,x,y,lab,col,stat,done){return '<g class="nd" id="'+id+'"><rect x="'+(x-115)+'" y="'+(y-55)+'" width="230" height="110" rx="18" fill="#fff" stroke="'+(done?C.done:'#868e96')+'" stroke-width="4"'+(done?'':' stroke-dasharray="11 8"')+'/>'+
+    tx(x,y+4,lab,{a:'middle',fs:lab.length>8?28:38,fw:900,c:col})+tx(x,y+38,stat,{a:'middle',fs:20,fw:800,c:done?C.done:'#6c757d'})+'</g>';}
+  var dots='';this.n=0;this.paths.forEach(function(P){this.n+=P.n;},this);for(var i=0;i<this.n;i++)dots+='<circle class="dt" r="9"/>';
+  function sdg(y,n,col,l1,l2,l3){return '<g class="sd"><rect x="1385" y="'+y+'" width="185" height="180" rx="14" fill="'+col+'"/>'+tx(1405,y+62,'SDG',{fs:22,fw:800,c:'#fff'})+tx(1460,y+66,n,{fs:56,fw:900,c:'#fff'})+tx(1405,y+106,l1,{fs:19,fw:800,c:'#fff'})+tx(1405,y+132,l2,{fs:19,fw:800,c:'#fff'})+(l3?tx(1405,y+158,l3,{fs:19,fw:800,c:'#fff'}):'')+'</g>';}
+  g.innerHTML=
+   pl(up,C.tpa)+pl(dn,C.eg)+pl(up2,C.tpa,1)+pl(up3,C.tio,1)+pl(dn2,C.eg,1)+pl(dn3,C.eg,1)+pl(vt,C.tio,1)+
+   '<g transform="translate(205 450) scale(.72)">'+use('bottle')+'</g>'+tx(205,640,'one PET bottle',{a:'middle',fs:28,fw:850})+
+   tx(445,140,'Job 1 · TPA builds the catalyst',{fs:30,fw:900,c:C.tpaD})+tx(445,762,'Job 2 · EG is the fuel for H₂',{fs:30,fw:900,c:C.egD})+
+   tx(445,800,'no Pt · no pump · no power',{fs:24,fw:700,c:C.mut})+tx(1225,445,'catalyst',{fs:24,fw:800,c:'#495057'})+
+   dots+
+   node('n1',560,230,'TPA',C.tpaD,'✓ recovered',1)+node('n2',900,230,'MIL-125(Ti)','#343a40','planned')+node('n3',1210,230,'TiO₂','#495057','planned')+
+   node('n4',560,650,'EG',C.egD,'✓ recovered',1)+node('n5',900,650,'Nafion N115',C.nafD,'hypothesis')+node('n6',1210,650,'H₂',C.h2,'planned')+
+   sdg(135,'7','#FCC30B','Affordable &','clean energy')+sdg(330,'12','#BF8B2E','Responsible','consumption &','production')+sdg(525,'13','#3F7E44','Climate','action');
+  this.dE=g.querySelectorAll('.dt');this.nE=g.querySelectorAll('.nd');this.sE=g.querySelectorAll('.sd');
+},
+tick:function(t,g){
+  var i,k;
+  for(i=0;i<this.nE.length;i++){var u=seg(t,.3+i*.35,.9+i*.35);O(this.nE[i],u);}
+  for(i=0;i<this.sE.length;i++)O(this.sE[i],seg(t,2.8+i*.35,3.4+i*.35));
+  var di=0;for(k=0;k<7;k++){var P=this.paths[k],sp=P.n>3?.3:.6;for(i=0;i<P.n;i++){var d=this.dE[di++],u2=((t*sp+i/P.n)%1),p=P.f(u2);d.setAttribute('cx',p[0].toFixed(1));d.setAttribute('cy',p[1].toFixed(1));
+    d.setAttribute('fill',P.solid?P.c:'#fff');d.setAttribute('stroke',P.c);d.setAttribute('stroke-width',P.solid?0:4);O(d,seg(t,2.4,3.2)*Math.sin(u2*Math.PI)*1.4);}}
+}});
+
+/* 8. Where we are */
+scenes.push({title:'Where we are: done vs planned',chip:['info','Status for 16–17 Dec 2026'],dur:14,
+build:function(g){
+  function card(x,t1,t2,t3){return '<g class="cd"><rect x="'+x+'" y="130" width="355" height="200" rx="18" fill="#fff" stroke="#2b8a3e" stroke-width="4"/>'+
+    '<circle cx="'+(x+34)+'" cy="168" r="17" fill="#2b8a3e"/><path d="M'+(x+25)+',168 l7,7 l12,-14" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'+
+    tx(x+62,180,t1,{fs:29,fw:900})+tx(x+22,234,t2,{fs:22,fw:700})+tx(x+22,268,t3,{fs:22,fw:700})+'</g>';}
+  var xs=[200,480,760,1090,1390],dates=['6–17 Dec','18–27 Dec','18–27 Dec','28 Dec – 3 Jan','After 3 Jan'],
+      l1=['Run 2 TPA mass;','MIL-125(Ti) → TiO₂','Dark EG transport','Paired H₂ runs','extra repeats,'],l2=['P25 baseline H₂ (Gate 1)','','(Gate 2)','','SEM, BET'];
+  var tl='';for(var i=0;i<5;i++){var now=i===0;
+    tl+='<g class="tn"><circle cx="'+xs[i]+'" cy="560" r="26" fill="'+(now?'#2b8a3e':'#fff')+'" stroke="'+(now?'#2b8a3e':'#495057')+'" stroke-width="4"/>'+tx(xs[i],569,String(i+1),{a:'middle',fs:26,fw:900,c:now?'#fff':C.ink})+
+      tx(xs[i],628,dates[i],{a:'middle',fs:27,fw:900})+tx(xs[i],662,l1[i],{a:'middle',fs:22,fw:700})+(l2[i]?tx(xs[i],690,l2[i],{a:'middle',fs:22,fw:700}):'')+
+      '<rect x="'+(xs[i]-75)+'" y="712" width="150" height="40" rx="20" fill="'+(now?'#2b8a3e':'#f1f3f5')+'" stroke="'+(now?'#2b8a3e':'#868e96')+'" stroke-width="2.5"'+(now?'':' stroke-dasharray="7 5"')+'/>'+
+      tx(xs[i],739,now?'in progress':'planned',{a:'middle',fs:20,fw:850,c:now?'#fff':'#495057'})+'</g>';}
+  g.innerHTML=
+   tx(60,104,'Done',{fs:32,fw:900,c:C.done})+tx(150,104,'(Stage 1: PET → TPA + EG)',{fs:22,fw:700,c:C.mut})+
+   card(60,'Hydrolysis','0.300 g PET · 2 M KOH','60 °C · 24 h (Run 1)')+card(435,'TPA 0.160 g','61.7% of theoretical TPA','single preliminary trial')+
+   card(810,'¹H NMR','TPA: one singlet δ 8.00','EG: δ 3.41 (+ residual δ 7.97)')+card(1185,'FTIR','acid C=O 1681 cm⁻¹','ester C=O 1717 cm⁻¹ absent')+
+   tx(60,410,'Next (Fig. 12)',{fs:32,fw:900})+
+   '<line id="ax" x1="80" y1="560" x2="1540" y2="560" stroke="#343a40" stroke-width="5" stroke-linecap="round" marker-end="url(#arK)"/>'+
+   '<g id="flag"><line x1="935" y1="440" x2="935" y2="560" stroke="#f59f00" stroke-width="5"/><path d="M935,440 l46,16 l-46,16 z" fill="#f59f00"/>'+tx(992,460,'All core experiments',{fs:22,fw:850})+tx(992,486,'by 3 Jan 2027',{fs:22,fw:850})+'</g>'+
+   '<circle id="ring" cx="200" cy="560" r="30" fill="none" stroke="#2b8a3e" stroke-width="5"/>'+tx(200,505,'we are here',{a:'middle',fs:22,fw:850,c:C.done,id:'here'})+tl+
+   tx(800,822,'Gate 1: baseline H₂ above the LOQ · Gate 2: ≥25% EG in receiver after 240 min',{a:'middle',fs:22,fw:700,c:C.mut});
+  this.cE=g.querySelectorAll('.cd');this.tE=g.querySelectorAll('.tn');
+},
+tick:function(t,g){
+  var i;
+  for(i=0;i<this.cE.length;i++)O(this.cE[i],seg(t,.2+i*.4,.8+i*.4));
+  var ax=$(g,'ax'),u=seg(t,1.8,3.4);ax.setAttribute('x2',lerp(80,1540,u).toFixed(1));O(ax,lin(t,1.8,1.9));
+  for(i=0;i<this.tE.length;i++)O(this.tE[i],seg(t,2.4+i*.35,3+i*.35));
+  O($(g,'flag'),seg(t,4.4,5));
+  var pu=(t>3)?((t-3)%1.6)/1.6:0;var ring=$(g,'ring');ring.setAttribute('r',(28+pu*26).toFixed(1));O(ring,t>3?1-pu:0);
+  O($(g,'here'),seg(t,3,3.6));
+}});
+
+/* ---------- app shell ---------- */
+var store={get:function(k,d){try{var v=localStorage.getItem('pet2h2.'+k);return v===null?d:JSON.parse(v);}catch(e){return d;}},set:function(k,v){try{localStorage.setItem('pet2h2.'+k,JSON.stringify(v));}catch(e){}}};
+var S={pet:store.get('pet',true),tpa:store.get('tpa',false),naf:store.get('naf',false),legend:store.get('legend',true),edge:store.get('edge',true),loops:store.get('loops',1),idle:store.get('idle',2),vlang:store.get('vlang',0),vshow:store.get('vshow',true)};
+var root=document.getElementById('scenes'),groups=[],cur=0,st=0,playing=true,auto=true,lastTouch=performance.now(),last=performance.now();
+scenes.forEach(function(s,i){var g=document.createElementNS(NS,'g');g.setAttribute('class','scene');g.style.opacity=0;g.style.display='none';
+  var inner=document.createElementNS(NS,'g');g.appendChild(inner);root.appendChild(g);
+  try{s.build(inner);}catch(e){inner.innerHTML='<text x="800" y="430" text-anchor="middle" font-size="30">Scene failed to load</text>';console.error(e);s.tick=function(){};}
+  s.inner=inner;groups.push(g);});
+var dotsEl=document.getElementById('dots');
+scenes.forEach(function(s,i){var b=document.createElement('button');b.className='dot';b.textContent=i+1;b.setAttribute('aria-label','Scene '+(i+1)+': '+s.title);
+  b.addEventListener('click',function(){manual();go(i);});dotsEl.appendChild(b);});
+var dotEls=dotsEl.querySelectorAll('.dot');
+
+function applySettings(){
+  document.body.classList.toggle('nolegend',!S.legend);document.body.classList.toggle('noedge',!S.edge);
+  var cs=document.querySelectorAll('.callout');for(var i=0;i<cs.length;i++)cs[i].style.display=S[cs[i].getAttribute('data-k')]?'':'none';
+  var tg=document.querySelectorAll('.tog');for(i=0;i<tg.length;i++){var on=!!S[tg[i].getAttribute('data-k')];tg[i].classList.toggle('on',on);tg[i].textContent=on?'On':'Off';}
+  var sg=document.querySelectorAll('.seg');for(i=0;i<sg.length;i++){var k=sg[i].getAttribute('data-k'),bs=sg[i].querySelectorAll('button');for(var j=0;j<bs.length;j++)bs[j].classList.toggle('on',String(S[k])===bs[j].getAttribute('data-v'));}
+}
+function setPlayIcon(){document.getElementById('playBtn').innerHTML=playing?'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>';
+  document.getElementById('playBtn').setAttribute('aria-label',playing?'Pause':'Play');}
+function setAuto(v){auto=v;document.getElementById('autoBtn').classList.toggle('on',auto);if(auto){playing=true;setPlayIcon();}}
+function manual(){lastTouch=performance.now();if(auto)setAuto(false);}
+function go(i){
+  var n=scenes.length;i=(i+n)%n;var prev=groups[cur];
+  if(i!==cur){prev.style.opacity=0;(function(p){setTimeout(function(){if(groups[cur]!==p)p.style.display='none';},480);})(prev);}
+  cur=i;st=0;var g=groups[cur];g.style.display='';
+  void g.getBoundingClientRect();g.style.opacity=1;
+  var s=scenes[cur];document.getElementById('sceneNum').textContent=cur+1;document.getElementById('sceneTitle').textContent=s.title;
+  var c=document.getElementById('chip');c.className='chip '+s.chip[0];c.textContent=s.chip[1];
+  for(var k=0;k<dotEls.length;k++)dotEls[k].classList.toggle('on',k===cur);
+  s.tick(0,s.inner,0);
+}
+function frame(now){
+  var dt=Math.min(.1,(now-last)/1000);last=now;
+  if(playing)st+=dt;
+  var s=scenes[cur];
+  try{s.tick(st%s.dur,s.inner,st);}catch(e){console.error(e);}
+  if(playing&&auto&&st>=s.dur*S.loops)go(cur+1);
+  if(!auto&&S.idle>0&&now-lastTouch>S.idle*60000)setAuto(true);
+  requestAnimationFrame(frame);
+}
+document.getElementById('prevBtn').addEventListener('click',function(){manual();go(cur-1);});
+document.getElementById('nextBtn').addEventListener('click',function(){manual();go(cur+1);});
+document.getElementById('playBtn').addEventListener('click',function(){manual();playing=!playing;setPlayIcon();});
+document.getElementById('replayBtn').addEventListener('click',function(){manual();st=0;playing=true;setPlayIcon();});
+document.getElementById('autoBtn').addEventListener('click',function(){lastTouch=performance.now();setAuto(!auto);});
+var sheet=document.getElementById('sheet');
+document.getElementById('setBtn').addEventListener('click',function(){manual();sheet.classList.add('open');});
+document.getElementById('closeSet').addEventListener('click',function(){sheet.classList.remove('open');});
+sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.classList.remove('open');});
+Array.prototype.forEach.call(document.querySelectorAll('.tog'),function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');S[k]=!S[k];store.set(k,S[k]);applySettings();});});
+Array.prototype.forEach.call(document.querySelectorAll('.seg button'),function(b){b.addEventListener('click',function(){var k=b.parentNode.getAttribute('data-k');S[k]=+b.getAttribute('data-v');store.set(k,S[k]);applySettings();});});
+/* swipe + edge taps on the stage */
+var stage=document.getElementById('stage'),p0=null;
+stage.addEventListener('pointerdown',function(e){p0={x:e.clientX,y:e.clientY,t:performance.now()};});
+stage.addEventListener('pointerup',function(e){if(!p0)return;var dx=e.clientX-p0.x,dy=e.clientY-p0.y,r=stage.getBoundingClientRect();
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.3){manual();go(cur+(dx<0?1:-1));}
+  else if(Math.abs(dx)<14&&Math.abs(dy)<14&&S.edge){var fx=(e.clientX-r.left)/r.width;if(fx<.18){manual();go(cur-1);}else if(fx>.82){manual();go(cur+1);}else lastTouch=performance.now();}
+  p0=null;});
+stage.addEventListener('pointercancel',function(){p0=null;});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='PageDown'){manual();go(cur+1);}else if(e.key==='ArrowLeft'||e.key==='PageUp'){manual();go(cur-1);}else if(e.key===' '){manual();playing=!playing;setPlayIcon();e.preventDefault();}});
+document.addEventListener('gesturestart',function(e){e.preventDefault();});
+/* full screen (where the browser allows it) and keep the screen awake */
+var de=document.documentElement,fsBtn=document.getElementById('fsBtn');
+if((de.requestFullscreen||de.webkitRequestFullscreen)&&!(window.navigator.standalone)){fsBtn.style.display='';
+  fsBtn.addEventListener('click',function(){manual();var fe=document.fullscreenElement||document.webkitFullscreenElement;
+    if(fe){(document.exitFullscreen||document.webkitExitFullscreen).call(document);}else{(de.requestFullscreen||de.webkitRequestFullscreen).call(de);}});}
+var lock=null;function wake(){try{if('wakeLock' in navigator&&document.visibilityState==='visible')navigator.wakeLock.request('screen').then(function(l){lock=l;}).catch(function(){});}catch(e){}}
+document.addEventListener('visibilitychange',wake);document.addEventListener('click',function once(){wake();document.removeEventListener('click',once);});wake();
+
+/* ---------- voice control (optional) ----------
+   Key words move to a scene. The match that ends latest in the newly heard words wins,
+   so "one bottle, two jobs" goes to scene 7, not 1. At most one jump every 3 s. */
+var VK=[
+ [/\bbottles?\b|landfill|nine percent|9 ?%|9 percent|recycl|shredd|plastic waste/, /عبو|قارور|نفايات|مخلفات|تدوير|بلاستيك/],
+ [/hydroly|potassium hydroxide|\bkoh\b|alkaline|ester bond|break(s|ing)? the chain/, /تحلل|هيدروكسيد|قلوي|قاعدي|روابط الإستر/],
+ [/hydrochloric|\bhcl\b|\bacid(ify|ified|ification)?\b|p ?h (2|two)|precipitat|white solid|filter|weigh|61\.7|sixty.one/, /حمض|تحميض|ترسيب|راسب|ترشيح|تجفيف|وزن|٦١|61/],
+ [/\bmof\b|mil.?125|titanium|framework|linker|calcin/, /تيتانيوم|إطار|اطار|رابط عضوي|تكليس/],
+ [/membrane|nafion|donnan|no pump|feed side/, /غشاء|نافيون|دونان|بدون مضخة/],
+ [/\buv\b|ultraviolet|\blight\b|electron|\bholes?\b|band gap/, /ضوء|فوق البنفسجي|إلكترون|الكترون|فجوة/],
+ [/two jobs|both (products|monomers)|\bsdgs?\b|sustainable development|circular|vision 2030/, /مهمتين|وظيفتين|التنمية المستدامة|رؤية|دائري/],
+ [/next steps?|timeline|future work|where we are|gate (1|one|2|two)/, /الخطوات القادمة|الخطوة القادمة|الجدول الزمني|العمل المستقبلي|أين وصلنا/]
+];
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition,rec=null,voiceOn=false,lastJump=0,seen={},toastT=0;
+var micBtn=document.getElementById('micBtn'),toastEl=document.getElementById('toast');
+function toast(msg,force){if(!S.vshow&&!force)return;toastEl.textContent=msg;toastEl.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('show');},force?4200:1800);}
+function matchScene(text){var best=-1,bestEnd=-1;
+  text=text.toLowerCase().replace(/terephthalic acid|terephthalate|حمض ال?تي?ري?فثاليك|تيريفثالات/g,' tpa ');
+  for(var i=0;i<VK.length;i++){var re=new RegExp(VK[i][0].source+'|'+VK[i][1].source,'g'),m;
+    while((m=re.exec(text))){var e=m.index+m[0].length;if(e>bestEnd||(e===bestEnd&&i>best)){bestEnd=e;best=i;}if(!m[0].length)re.lastIndex++;}}
+  return best;}
+function onHeard(fresh){var i=matchScene(fresh);if(i<0)return;var now=performance.now();
+  lastTouch=now;if(i===cur||now-lastJump<3000)return;lastJump=now;if(auto)setAuto(false);go(i);toast('🎤 “'+fresh.trim().split(/\s+/).slice(-4).join(' ')+'” → scene '+(i+1));}
+function startRec(){rec=new SR();rec.lang=S.vlang?'ar-SA':'en-US';rec.continuous=true;rec.interimResults=true;rec.maxAlternatives=1;seen={};
+  rec.onresult=function(e){for(var r=e.resultIndex;r<e.results.length;r++){var tr=e.results[r][0].transcript,done=seen[r]||0;
+    if(tr.length>done){onHeard(tr.slice(Math.max(0,done-12)));seen[r]=tr.length;}}};
+  rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){setVoice(false);toast('Microphone blocked: allow it for this page in Safari settings',true);}};
+  rec.onend=function(){if(voiceOn)setTimeout(function(){if(voiceOn){try{startRec();}catch(x){}}},250);};
+  try{rec.start();}catch(x){}}
+function setVoice(v){voiceOn=v;micBtn.classList.toggle('on',v);micBtn.setAttribute('aria-pressed',v?'true':'false');
+  if(v){startRec();toast(S.vlang?'🎤 أستمع…':'🎤 Listening',true);}else if(rec){try{rec.onend=null;rec.stop();}catch(x){}rec=null;}}
+micBtn.addEventListener('click',function(){lastTouch=performance.now();
+  if(!SR){toast('Voice needs Safari or Chrome on an https page (not the claude.ai viewer)',true);return;}setVoice(!voiceOn);});
+Array.prototype.forEach.call(document.querySelectorAll('.seg[data-k="vlang"] button'),function(b){b.addEventListener('click',function(){if(voiceOn){setVoice(false);setTimeout(function(){setVoice(true);},300);}});});
+window.__matchScene=matchScene;
+applySettings();setPlayIcon();setAuto(true);go(0);
+var hm=/s=(\d+)(?:&t=([\d.]+))?/.exec(location.hash||'');if(hm){setAuto(false);go(+hm[1]-1);st=+(hm[2]||0);if(hm[2]){playing=false;setPlayIcon();}}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
